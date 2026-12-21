@@ -1,0 +1,1 @@
+{ "buildCommand": "node database/deploy.mjs && npm run build" }

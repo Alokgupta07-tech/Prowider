@@ -1,0 +1,52 @@
+{
+  "name": "prowider",
+  "version": "1.0.0",
+  "description": "Prowider enquiry routing and provider workspace",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "node database/run.mjs",
+    "db:seed": "node database/run.mjs --seed",
+    "test": "vitest run tests/unit.test.ts",
+    "test:integration": "vitest run tests/db.test.ts",
+    "test:e2e": "playwright test",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run test:integration && npm run build && npm run test:e2e && npm run test:http",
+    "test:http": "node tests/http.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.24",
+    "geist": "^1.10.0",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "swr": "^2.5.1",
+    "zod": "^4.6.7",
+    "@next/env": "16.5.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}
