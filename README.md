@@ -1,5 +1,9 @@
 # Prowider
 
+[Live demo](https://prowider-lemon.vercel.app) · [Request a service](https://prowider-lemon.vercel.app/request-service) · [Dashboard](https://prowider-lemon.vercel.app/dashboard) · [Test tools](https://prowider-lemon.vercel.app/test-tools)
+
+The deployment smoke test created one synthetic Service 2 enquiry for Providers 5, 6 and 7. Its duplicate was rejected and all nine integrity checks returned zero violations. The demo is shared, so check current capacity before running batches.
+
 A customer sends one enquiry. Three eligible providers receive it together, or the request waits with a reason. The reviewer workspace shows provider capacity, the actual selection trace and delivery failures.
 
 | Route | Purpose |
